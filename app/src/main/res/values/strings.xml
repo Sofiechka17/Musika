@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Audio Player</string>
+    <string name="http">HTTP</string>
+    <string name="stream">Stream</string>
+    <string name="raw">Raw</string>
+    <string name="info">Info</string>
+</resources>
